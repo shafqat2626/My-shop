@@ -1,0 +1,6 @@
+{
+  "name": "SmartTable Pro",
+  "description": "Mobile-friendly spreadsheet, customizable database, formula engine, forms, and analytics studio.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
